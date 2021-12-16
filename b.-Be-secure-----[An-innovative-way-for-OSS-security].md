@@ -2,7 +2,7 @@
 
 There are mainly 5 stages with which Be-Secure ensure OSS security.
 
-![test](https://github.com/jobyko/Be-Secure-blog/blob/main/assets/img/5-stages.PNG)
+![test](https://github.com/jobyko/Be-Secure-blog/blob/main/assets/img/5-stage.PNG)
 
 With these step an open source software security is being ensured. Based on the tool/application the approach will change drastically even thought the steps remains the same. 
 
