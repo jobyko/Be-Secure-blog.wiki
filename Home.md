@@ -4,7 +4,7 @@ The word "open source" points to software in the public domain that people can f
 
 By design, open source software promote collaboration and sharing because they permit other people to make modifications to source code and incorporate those changes into their own projects. They encourage computer programmers to access, view, and modify open source software whenever they like, as long as they let others do the same when they share their work
 
-### [An introduction to OSS Security](https://github.com/jobyko/Be-Secure-blog/wiki/a.-Introduction)
+### [An introduction to OSS Security](https://github.com/jobyko/Be-Secure-blog/wiki/a.-An-introduction-to-OSS-Security)
 
 ### [Be-secure - An innovative way for OSS security](https://github.com/jobyko/Be-Secure-blog/wiki/b.-Be-secure-----%5BAn-innovative-way-for-OSS-security%5D)
 
