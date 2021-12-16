@@ -6,9 +6,9 @@ As far as security is concerned, the big win in using open source software shoul
 
 ### [An introduction to OSS Security](https://github.com/jobyko/Be-Secure-blog/wiki/a.-Introduction)
 
-### [Be-secure way of OSS security](https://github.com/jobyko/Be-Secure-blog/wiki/b.-Be-secure-Process)
+### [Be-secure - An innovative way for OSS security](https://github.com/jobyko/Be-Secure-blog/wiki/b.-Be-secure-Process)
 
-### [Patch Storing and release process](https://github.com/jobyko/Be-Secure-blog/wiki/c.-Patch-Storing-and-release-process.)
+### [Be-secure - Patch Storing and release process](https://github.com/jobyko/Be-Secure-blog/wiki/c.-Patch-Storing-and-release-process.)
 
 
 
