@@ -1,6 +1,8 @@
 ### Final phase - Patch storing
 
 The patch produced during the process is going to be a gem of the entire process. These needs to be preserved securely for later use.
+  
+     [ Tools used for the patch related activities ]
 
      [ It should be kept inside organization ]
 
