@@ -1,4 +1,4 @@
-## Secure OSS - Drupal security
+# Secure OSS - Drupal security
 
 ### Open Source Software (OSS)
 
