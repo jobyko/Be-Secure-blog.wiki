@@ -85,7 +85,7 @@ From <https://www.techopedia.com/definition/24537/patch>
 
        [General method for Updating patch in Be-Secure]
 
-              [Hints]
+              [Points to be explanded]
 
               -> The environment script will check the patch availability for that specific version of the application]
 
