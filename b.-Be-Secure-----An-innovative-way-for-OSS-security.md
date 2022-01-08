@@ -93,3 +93,29 @@ From <https://www.techopedia.com/definition/24537/patch>
               -> If the patch available then it will fetch it and update the env script  with reference to the patch.]
 
               -> Next time when install app, environment script will ensure the patch also to be installed.]
+
+
+
+
+------------------------------------------------------------------------
+
+Suggetions from arun:
+what is besecure
+
+
+how besecure
+	how it besecure make opensource software secure 
+	
+
+red teaming activiy is looop active which alwayw work expose the vulenrbility
+
+write playbook to use vulenrbility to create a exploite
+
+blue team relae patch based on the  explootie, vulneratibility.
+
+
+
+why
+importence:
+
+
