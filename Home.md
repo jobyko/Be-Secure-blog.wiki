@@ -9,11 +9,11 @@
 
 * #### [Remediating identified vulnerability](https://github.com/jobyko/Be-Secure-blog/wiki/Remediating-identified-vulnerability)
 
-* #### [Blue teaming to validate and publish patches]()
+* #### [Blue teaming to validate and publish patches](https://github.com/jobyko/Be-Secure-blog/wiki/Blue-teaming-to-validate-and-publish-patches)
 
-* #### [Red teaming to identify new security issues ]()
+* #### [Red teaming to identify new security issues ](https://github.com/jobyko/Be-Secure-blog/wiki/Red-teaming-to-identify-new-security-issues)
 
-* #### [How Be-Secure can be leveraged to secure OSS]()
+* #### [How Be-Secure can be leveraged to secure OSS](https://github.com/jobyko/Be-Secure-blog/wiki/How-Be-Secure-can-be-leveraged-to-secure-OSS)
 
 
 
