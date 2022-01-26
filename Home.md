@@ -3,7 +3,7 @@
 
 * #### [Why do we need to secure open source project](https://github.com/jobyko/Be-Secure-blog/wiki/Why-do-we-need-to-secure-open-source-project)
 
-* #### [Identifying a security threat vectors in an open source project]()
+* #### [Identifying a security threat vectors in an open source project](https://github.com/jobyko/Be-Secure-blog/wiki/Identifying-a-security-threat-vectors-in-an-open-source-project)
 
 * #### [Identifying vulnerabilities in an open source project]()
 
