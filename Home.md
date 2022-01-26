@@ -7,7 +7,7 @@
 
 * #### [Identifying vulnerabilities in an open source project](https://github.com/jobyko/Be-Secure-blog/wiki/Identifying-vulnerabilities-in-an-open-source-project)
 
-* #### [Remediating identified vulnerability]()
+* #### [Remediating identified vulnerability](https://github.com/jobyko/Be-Secure-blog/wiki/Remediating-identified-vulnerability)
 
 * #### [Blue teaming to validate and publish patches]()
 
