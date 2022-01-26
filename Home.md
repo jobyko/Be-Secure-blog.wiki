@@ -1,4 +1,4 @@
-# Secure OSS - Drupal security
+# Why do we need to secure open source project
 
 ### Open Source Software (OSS)
 
@@ -13,13 +13,19 @@ There are some issues too with OSS,  First, by far the majority of projects are 
 
 If a person not a developer, he/she might be surprised at just how much of the organization’s software relies on open source components. Using community-produced software saves development time and cost, and allows organizations to essentially outsource maintenance to a worldwide community of organizations and volunteer developers. These wins have led to suggestions that there’s more open source code than proprietary code in the majority of organizational codebases, with on average a single codebase containing over 250 open source components.
 
-### Document contents
+### Other blog series 
 
-#### [An introduction to OSS Security](https://github.com/jobyko/Be-Secure-blog/wiki/a.-An-introduction-to-OSS-Security)
+#### [Identifying a security threat vectors in an open source project]()
 
-#### [Be-secure - An innovative way for OSS security](https://github.com/jobyko/Be-Secure-blog/wiki/b.-Be-secure-----%5BAn-innovative-way-for-OSS-security%5D)
+#### [Identifying vulnerabilities in an open source project]()
 
-#### [Be-secure - Patch Storing and release process](https://github.com/jobyko/Be-Secure-blog/wiki/c.-Patch-Storing-and-release-process.)
+#### [Remediating identified vulnerability]()
+
+#### [Blue teaming to validate and publish patches]()
+
+#### [Red teaming to identify new security issues ]()
+
+#### [How Be-Secure can be leveraged to secure OSS]()
 
 
 
