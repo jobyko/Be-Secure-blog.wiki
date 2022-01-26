@@ -5,7 +5,7 @@
 
 * #### [Identifying a security threat vectors in an open source project](https://github.com/jobyko/Be-Secure-blog/wiki/Identifying-a-security-threat-vectors-in-an-open-source-project)
 
-* #### [Identifying vulnerabilities in an open source project]()
+* #### [Identifying vulnerabilities in an open source project](https://github.com/jobyko/Be-Secure-blog/wiki/Identifying-vulnerabilities-in-an-open-source-project)
 
 * #### [Remediating identified vulnerability]()
 
