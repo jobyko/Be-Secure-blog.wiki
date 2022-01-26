@@ -1,4 +1,3 @@
-# Why do we need to secure open source project
 
 ### Open Source Software (OSS)
 
