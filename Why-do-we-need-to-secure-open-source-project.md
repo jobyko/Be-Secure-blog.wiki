@@ -12,7 +12,7 @@ There are some issues too with OSS,  First, by far the majority of projects are 
 
 If a person not a developer, he/she might be surprised at just how much of the organization’s software relies on open source components. Using community-produced software saves development time and cost, and allows organizations to essentially outsource maintenance to a worldwide community of organizations and volunteer developers. These wins have led to suggestions that there’s more open source code than proprietary code in the majority of organizational codebases, with on average a single codebase containing over 250 open source components.
 
-![Open Source Software Security](https://github.com/jobyko/Be-Secure-blog/blob/main/assets/img/oss-security.PNG)
+<img src="https://github.com/jobyko/Be-Secure-blog/blob/main/assets/img/oss-security.PNG" width="500" height="150" />
 
 Open source security refers to the tools/processes used to secure and manage OSS and compliance from development to production. The best features of these tools/processes are, they automatically discover open source dependencies in the applications, provide critical versioning and usage information, and trigger alerts when risks and policy violations are detected anywhere across the SDLC. Then in production, they automatically monitor, block, and alert on attacks targeting any open source vulnerability so that one can take quick action.
 
