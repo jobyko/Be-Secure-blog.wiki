@@ -50,9 +50,7 @@ Environment make the installation fast and easy process. Only with one or two co
 
 Vulnerability
 
-A cybersecurity vulnerability is any weakness within an organization’s information systems, internal controls, or system processes that can be exploited
-		 
-Even though the technologies are improving, the number of vulnerabilities are also increasing. 	
+A cybersecurity vulnerability is any weakness within an organization’s information systems, internal controls, or system processes that can be exploited. Even though the technologies are improving, the number of vulnerabilities are also increasing. 	
 		
 ### Type and name of common scanning tool and its features
 There are different type of scanning  tools both OSS and commercial software which will expose the vulnerabilities,  some among the list includes, 
